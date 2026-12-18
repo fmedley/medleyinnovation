@@ -49,17 +49,20 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" media="print" onload="this.media=&#39;all&#39;" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" /></noscript>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
+  @font-face{font-family:'Poppins Fallback';src:local('Arial');size-adjust:112.25%;ascent-override:93.05%;descent-override:31.02%;line-gap-override:8.86%}
+    @font-face{font-family:'Playfair Fallback';src:local('Times New Roman');size-adjust:112.45%;ascent-override:96.84%;descent-override:22.57%;line-gap-override:0%}
+    :root {
     --navy: #0D2B55; --navy-dark: #081A36; --navy-mid: #163869;
     --gold: #E8A020; --gold-light: #F5C060; --teal: #1D9E75;
     --white: #FFFFFF; --off-white: #F7F6F2; --gray-light: #E8E5DE;
     --gray-text: #555; --body-text: #2A2826;
     --accent: #C0392B;
-    --serif: 'Playfair Display', Georgia, serif;
-    --sans: 'Poppins', 'Segoe UI', sans-serif;
+    --serif: 'Playfair Display', 'Playfair Fallback', Georgia, serif;
+    --sans: 'Poppins', 'Poppins Fallback', 'Segoe UI', sans-serif;
   }
   html { scroll-behavior: smooth; }
   body { font-family: var(--sans); font-size: 16px; line-height: 1.7; color: var(--body-text); background: var(--off-white); }
@@ -107,7 +110,7 @@
   .section-off { background: var(--off-white); }
   .section-navy { background: var(--navy); }
   .section-inner { max-width: 1060px; margin: 0 auto; }
-  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--teal); margin-bottom: 10px; }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--teal-dark); margin-bottom: 10px; }
   .section-title { font-family: var(--serif); font-size: 36px; font-weight: 700; line-height: 1.2; color: var(--navy); margin-bottom: 14px; }
   .section-title-white { color: var(--white); }
   .section-sub { font-size: 16px; font-weight: 300; color: var(--gray-text); max-width: 620px; line-height: 1.75; margin-bottom: 40px; }
@@ -296,6 +299,7 @@
 
   </ul>
 </nav>
+<main id="main-content">
 
 <div class="breadcrumb">
   <a href="/">Home</a> &rsaquo; <a href="/#programs">Programs</a> &rsaquo; Re-Entry & Justice-Impacted Financial Empowerment
@@ -507,6 +511,7 @@
   <a href="/#contact" class="btn-white">Get In Touch &rarr;</a>
 </div>
 
+</main>
 <footer class="footer">
   <div class="footer-top">
     <div class="footer-brand">
