@@ -198,6 +198,16 @@
     .nav-links li:last-child a { margin: 8px 24px 0; border-radius: 8px; }
     .nav-toggle { display: flex; }
   }
+
+/* === Mobile header optimization (2026-12-18): compact height, fit wordmark, visible menu, no overflow === */
+@media (max-width:768px){
+  .nav{height:58px !important;padding:0 16px !important}
+  .nav-logo{white-space:nowrap}
+  .nav-logo .name{font-size:clamp(18px,5vw,22px) !important;letter-spacing:0.2px !important}
+  .nav-logo .tagline{font-size:8.5px !important;letter-spacing:2px !important;margin-top:1px !important}
+  .nav-toggle{display:flex !important;min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:4px}
+  .nav-links{top:58px !important}
+}
 </style>
 </head>
 <body>
@@ -211,17 +221,14 @@
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links" id="nav-links">
-    <li><a href="/" >Home</a></li>
-<li><a href="/workforce-readiness.html" >Workforce</a></li>
-<li><a href="/career-readiness.html" >Career</a></li>
-<li><a href="/entrepreneurship.html" >Business</a></li>
-<li><a href="/youth-financial-literacy.html" >Youth</a></li>
-<li><a href="/reentry-empowerment.html" >Re-Entry</a></li>
-<li><a href="/community-wellness.html">Community</a></li>
-<li><a href="/digital-banking.html" >Banking</a></li>
-<li><a href="/resources.html">Resources</a></li>
-<li><a href="/partner-with-us.html">Partner With Us</a></li>
-
+    <li><a href="/">Home</a></li>
+    <li><a href="/#programs">Our Programs</a></li>
+    <li><a href="/#who-we-serve">Who We Serve</a></li>
+    <li><a href="/#mission">About Us</a></li>
+    <li><a href="/resources.html">Financial Literacy Resources</a></li>
+    <li><a href="/#funding">Funding &amp; Partnerships</a></li>
+    <li><a href="/partner-with-us.html">Partner With Us</a></li>
+    <li><a href="/#contact" class="nav-cta">Contact Us</a></li>
   </ul>
 </nav>
 <main id="main-content">
