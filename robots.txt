@@ -29,4 +29,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://www.medleyinnovation.com/sitemap.xml
+Sitemap: https://medleyinnovation.com/sitemap.xml
