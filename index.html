@@ -745,6 +745,11 @@
   .hero-btns{flex-direction:column !important;gap:12px !important}
   .hero-btns a{display:block !important;width:100% !important;text-align:center !important}
 }
+
+/* === Desktop nav fit (2026-12-18): tighten link spacing in the narrow band just above the mobile breakpoint so the 8-item nav never overflows === */
+@media (min-width:1263px) and (max-width:1340px){
+  .nav-links li a{font-size:12px !important;padding-left:5px !important;padding-right:5px !important}
+}
 </style>
 </head>
 <body>

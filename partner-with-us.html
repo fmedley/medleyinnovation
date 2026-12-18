@@ -303,6 +303,11 @@
   .nav-toggle{display:flex !important;min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:4px}
   .nav-links{top:58px !important}
 }
+
+/* === Desktop nav fit (2026-12-18): tighten link spacing in the narrow band just above the mobile breakpoint so the 8-item nav never overflows === */
+@media (min-width:1263px) and (max-width:1340px){
+  .nav-links li a{font-size:12px !important;padding-left:5px !important;padding-right:5px !important}
+}
 </style>
 <script type="application/ld+json">
 {
