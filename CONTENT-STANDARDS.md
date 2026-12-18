@@ -73,10 +73,11 @@ The approved funding-alignment heading is "Align Your Financial Education Progra
 - Maintain readable typography, accessible controls (44px minimum touch targets), adequate contrast, and responsive layouts.
 - Do not undertake unnecessary redesigns or performance changes solely to improve automated scores.
 
-## Email
+## Email and phone
 
 - `info@medleyinnovation.com` is the primary public-facing address. Use it in all displayed content, mailto links, JSON-LD, and llms.txt, in lowercase.
 - `fred@medleyinnovation.com` is reserved for direct executive correspondence. Do not display it publicly on the site.
+- Approved business telephone: display as `+1.702.530.8847`, link as `tel:+17025308847`, structured data as `+17025308847`. Intentionally the same number used by The Medley Group. Do not place it in the navigation header.
 - Do not change form delivery recipients, DNS, MX, SPF, DKIM, or DMARC without approval.
 
 ## Preserve
