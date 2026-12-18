@@ -255,6 +255,11 @@
 @media (min-width:1263px) and (max-width:1340px){
   .nav-links li a{font-size:12px !important;padding-left:5px !important;padding-right:5px !important}
 }
+
+/* === Hamburger <-> X (2026-12-18): animate the three bars into an X when the menu is open; driven by aria-expanded, kept in sync with the menu's .open state === */
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 </style>
 <script type="application/ld+json">
 {
@@ -297,7 +302,7 @@
     <span class="name">Medley Innovation</span>
     <span class="tagline">Financial Empowerment</span>
   </a>
-  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links" id="nav-links">
@@ -574,5 +579,21 @@
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
 </script>
 <script>var _cy=document.getElementById("copyright-year");if(_cy)_cy.textContent=new Date().getFullYear();</script>
+<script>
+/* Mirror the mobile menu's open/closed state onto the toggle button for the X icon,
+   the aria-expanded state and the accessible label. Observes the existing .open
+   toggle so it works with every page's handler without changing it. */
+(function(){
+  var t=document.getElementById('nav-toggle'), l=document.getElementById('nav-links');
+  if(!t||!l) return;
+  function sync(){
+    var open=l.classList.contains('open');
+    t.setAttribute('aria-expanded', open?'true':'false');
+    t.setAttribute('aria-label', open?'Close navigation menu':'Open navigation menu');
+  }
+  sync();
+  new MutationObserver(sync).observe(l,{attributes:true,attributeFilter:['class']});
+})();
+</script>
 </body>
 </html>
