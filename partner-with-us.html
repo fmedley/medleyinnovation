@@ -740,7 +740,7 @@
       var btn = pf.querySelector('button[type="submit"], input[type="submit"]');
       var label = btn ? btn.textContent : '';
       if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
-      fetch('https://formsubmit.co/ajax/info@medleyinnovation.com', { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(pf) })
+      fetch('https://formsubmit.co/ajax/support@medleyinnovation.com', { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(pf) })
         .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
         .then(function (res) {
           if (!res.ok || String(res.d.success) !== 'true') throw new Error('not delivered');
